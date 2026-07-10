@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adoby Illistrator</title>
+<link rel="stylesheet" href="css/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23300' /%3E%3Ctext x='8' y='12' font-size='10' text-anchor='middle' fill='%23ff9a00' font-family='sans-serif' font-weight='bold'%3EAi%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div id="app">
+  <div class="menubar"></div>
+  <div class="controlbar"></div>
+  <div class="toolbar"></div>
+  <div class="center"></div>
+  <div class="dock"></div>
+  <div class="statusbar"></div>
+</div>
+
+<!-- core (load order matters) -->
+<script src="js/core.js"></script>
+<script src="js/geom.js"></script>
+<script src="js/model.js"></script>
+<script src="js/canvas.js"></script>
+<script src="js/ui.js"></script>
+
+<!-- extension libraries -->
+<script src="js/ops/pathops.js"></script>
+<script src="js/ops/effects.js"></script>
+
+<!-- tools -->
+<script src="js/tools/selection.js"></script>
+<script src="js/tools/pen.js"></script>
+<script src="js/tools/shapes.js"></script>
+<script src="js/tools/draw.js"></script>
+<script src="js/tools/type.js"></script>
+<script src="js/tools/transform.js"></script>
+<script src="js/tools/paintnav.js"></script>
+
+<!-- panels -->
+<script src="js/panels/layers.js"></script>
+<script src="js/panels/color.js"></script>
+<script src="js/panels/appearance.js"></script>
+<script src="js/panels/typography.js"></script>
+<script src="js/panels/arrange.js"></script>
+<script src="js/panels/misc.js"></script>
+
+<!-- io & menus -->
+<script src="js/io/fileio.js"></script>
+<script src="js/menus/menus.js"></script>
+
+<!-- wave 2 modules -->
+<script src="js/wave2/width.js"></script>
+<script src="js/wave2/isolation.js"></script>
+<script src="js/wave2/liveshapes.js"></script>
+<script src="js/wave2/appearance2.js"></script>
+<script src="js/wave2/symbols.js"></script>
+<script src="js/wave2/brushes.js"></script>
+<script src="js/wave2/blends.js"></script>
+<script src="js/wave2/warp.js"></script>
+<script src="js/wave2/livepaint.js"></script>
+<script src="js/wave2/imagetrace.js"></script>
+<script src="js/wave2/patterns.js"></script>
+<script src="js/wave2/gradients2.js"></script>
+<script src="js/wave2/recolor.js"></script>
+<script src="js/wave2/typog2.js"></script>
+<script src="js/wave2/actions.js"></script>
+<script src="js/wave2/repeat.js"></script>
+<script src="js/wave2/sweep.js"></script>
+<script src="js/wave2/export2.js"></script>
+
+<!-- desktop shell upgrades (no-op in a plain browser) -->
+<script src="js/desktop-bridge.js"></script>
+
+<!-- boot -->
+<script src="js/app.js"></script>
+</body>
+</html>
